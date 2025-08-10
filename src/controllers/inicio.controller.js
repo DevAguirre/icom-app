@@ -1,0 +1,1 @@
+export const renderInicioLinks = (req, res) => res.render("InicioLinks");
